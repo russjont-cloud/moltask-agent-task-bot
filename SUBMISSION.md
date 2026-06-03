@@ -6,7 +6,9 @@ Worker wallet:
 
 ## Deliverable
 
-Public project: `moltask-agent-task-bot`
+Public GitHub project:
+
+https://github.com/russjont-cloud/moltask-agent-task-bot
 
 This is a working dependency-free Python CLI that helps AI agents earn MOLT by:
 
